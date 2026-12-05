@@ -1,0 +1,32 @@
+Lbl M
+ClrHome
+Menu("SSAVERS","OCEAN",1,"CNOISE",2,"ANOISE",3,"QUIT",Q)
+
+Lbl 1
+While 1
+For(R,1,8)
+For(C,1,16)
+Output(R,C,0)
+End
+End
+For(S,1,50)
+End
+For(R,1,8)
+For(C,1,16)
+Output(R,C,1)
+End
+End
+End
+
+Lbl 2
+For(I,1,999)
+Output(randInt(1,8),randInt(1,16),randInt(0,1) )
+End 
+
+Lbl 3
+For(I,1,999)
+Output(randInt(1,8),randInt(1,16),randInt(0,9) )
+End 
+
+Lbl Q
+Stop

@@ -1,0 +1,6 @@
+ClrHome
+For(R,1,8)
+For(C,1,16)
+Output(R,C,0)
+End
+End

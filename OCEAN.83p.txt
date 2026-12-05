@@ -1,0 +1,15 @@
+ClrHome
+While 1
+For(R,1,8)
+For(C,1,16)
+Output(R,C,0)
+End
+End
+For(S,1,50)
+End
+For(R,1,8)
+For(C,1,16)
+Output(R,C,1)
+End
+End
+End
